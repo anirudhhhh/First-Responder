@@ -1,0 +1,29 @@
+# K8s First Responder Agent — Python dependencies
+# Install: pip install -r requirements.txt
+
+# ── LangGraph / LangChain ───────────────────────────────────────────────────
+langgraph>=0.2
+langchain-core>=0.2
+
+# ── LLM ─────────────────────────────────────────────────────────────────────
+google-genai>=1.0
+
+# ── Web server ───────────────────────────────────────────────────────────────
+fastapi>=0.111
+uvicorn[standard]>=0.30
+python-socketio[asyncio_client]>=5.11
+
+# ── Kubernetes ───────────────────────────────────────────────────────────────
+kubernetes>=28
+
+# ── HTTP client ──────────────────────────────────────────────────────────────
+requests>=2.31
+
+# ── Config ───────────────────────────────────────────────────────────────────
+python-dotenv>=1.0
+
+# ── Tests ────────────────────────────────────────────────────────────────────
+pytest>=8.0
+pytest-asyncio>=0.23
+
+

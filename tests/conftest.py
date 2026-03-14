@@ -1,0 +1,5 @@
+import os
+import sys
+
+# Add the project root to sys.path so pytest can find modules like 'nodes' and 'graph'
+sys.path.insert(0, os.path.abspath(os.path.dirname(__file__) + '/..'))
